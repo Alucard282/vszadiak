@@ -1,0 +1,11 @@
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\bin\Debug\WindowsFormsgoroscop.exe.config
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\bin\Debug\WindowsFormsgoroscop.exe
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\bin\Debug\WindowsFormsgoroscop.pdb
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.csproj.AssemblyReference.cache
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.csproj.SuggestedBindingRedirects.cache
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.Form1.resources
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.Properties.Resources.resources
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.csproj.GenerateResource.cache
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.csproj.CoreCompileInputs.cache
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.exe
+C:\Users\Public\11ОПТорчило и Калинин\WindowsFormsgoroscop\obj\Debug\WindowsFormsgoroscop.pdb
